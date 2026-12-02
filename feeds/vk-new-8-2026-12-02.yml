@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2026-12-02 21:00">
+  <shop>
+    <name>Lara Studio | Дизайнерский текстиль</name>
+    <company>Lara Studio</company>
+    <url>https://larastudio-textile.github.io/</url>
+    <currencies><currency id="RUR" rate="1"/></currencies>
+    <categories><category id="2">Сумки-тоуты</category></categories>
+    <offers>
+      <offer id="LS-0039" available="true">
+        <name>Сумка-тоут Ikat Terra</name>
+        <url>https://larastudio-textile.github.io/item-ls-0039.html</url>
+        <price>3900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0039/LS-0039_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0039/LS-0039_02.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0039/LS-0039_03.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0039/LS-0039_04.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0039/LS-0039_05.jpg</picture>
+        <description>Геометрический орнамент в стиле икат задаёт рисунок этой сумки. Бежевые и коричневые мотивы с терракотовыми акцентами создают выразительную текстильную композицию.
+
+Основная ткань — дак с этническим принтом. Внутри — однотонный дак насыщенного терракотового цвета, который поддерживает цветовые акценты рисунка.
+
+Модель выполнена в формате вместительного тоута без застёжки.
+
+Характеристики:
+- Лицевая ткань: Дак с этническим принтом в стиле икат
+- Оборот / кайма: Дак насыщенного терракотового цвета
+- Размер, см: ширина  /  высота / глубина - 36 / 28 / 15.</description>
+        <param name="Артикул">LS-0039</param>
+      </offer>
+      <offer id="LS-0040" available="true">
+        <name>Сумка-тоут Ikat Terra Lock</name>
+        <url>https://larastudio-textile.github.io/item-ls-0040.html</url>
+        <price>4300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0040/LS-0040_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0040/LS-0040_02.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0040/LS-0040_03.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0040/LS-0040_04.jpg</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0040/LS-0040_05.jpg</picture>
+        <description>Геометрический мотив икат в сочетании с насыщенным терракотовым цветом создаёт выразительное сочетание.
+
+Основная ткань — дак с этническим принтом. Внутри — однотонный дак терракотового цвета.
+
+Модель дополнена пластиковой тракторной молнией с одним бегунком. Концевик молнии выполнен из ткани.
+
+Характеристики:
+- Лицевая ткань: Дак с этническим принтом в стиле икат
+- Оборот / кайма: Дак насыщенного терракотового цвета. 
+- Размер, см: ширина  /  высота / глубина - 36 / 28 / 15.
+- Комплектация / фурнитура: Пластиковая &quot;тракторная&quot; молния с одним бегунком и концевиком из ткани.</description>
+        <param name="Артикул">LS-0040</param>
+      </offer>
+      <offer id="LS-0041" available="true">
+        <name>Сумка-узелок Stripe Midnight</name>
+        <url>https://larastudio-textile.github.io/item-ls-0041.html</url>
+        <price>4500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0041/LS-0041_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0041/LS-0041_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0041/LS-0041_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0041/LS-0041_04.jfif</picture>
+        <description>В этой модели главное — сочетание материалов. Гладкий чёрный дюшес дополнен вставкой из чёрного твида с микропайетками. Небольшие блестящие элементы меняют восприятие поверхности при разном освещении.
+
+Конструкция сумки построена на ручках разной длины, которые формируют характерный узел. Сформированное дно помогает сохранить объёмную форму.
+
+Внутри — чёрный атлас. Сумка закрывается на магнитную кнопку.
+
+Характеристики:
+- Лицевая ткань: Комбинация черного дюшеса (основная ткань) и черного твида с микро пайетками (декор)
+- Оборот / кайма: Черный атлас
+- Конструкция / форма: Узел с разновеликими ручками и сформированным дном
+- Размер, см: дно: 22 х 9 см  / высота стенок: 17 см / высота в узле -  36 см
+- Комплектация / фурнитура: магнитная кнопка</description>
+        <param name="Артикул">LS-0041</param>
+      </offer>
+      <offer id="LS-0042" available="true">
+        <name>Сумка-узелок Stripe Burgundy</name>
+        <url>https://larastudio-textile.github.io/item-ls-0042.html</url>
+        <price>3900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0042/LS-0042_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0042/LS-0042_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0042/LS-0042_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0042/LS-0042_04.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0042/LS-0042_05.jfif</picture>
+        <description>Принтованный микровельвет задаёт характер этой модели. Его рисунок сочетается с чёрным дюшесом, который использован в декоративных деталях сумки.
+
+Внутри — чёрный атлас.
+
+Конструкция с ручками разной длины позволяет сформировать характерный узел. Сумка имеет небольшое сформированное дно и закрывается на магнитную кнопку.
+
+Характеристики:
+- Лицевая ткань: Комбинация принтованного микровельвета (основная ткань) и черного дюшеса (декор)
+- Оборот / кайма: Черный атлас
+- Конструкция / форма: Узел с разновеликими ручками и сформированным дном
+- Размер, см: дно: 22 х 9 см  / высота стенок: 17 см / высота в узле -  36 см
+- Комплектация / фурнитура: магнитная кнопка</description>
+        <param name="Артикул">LS-0042</param>
+      </offer>
+      <offer id="LS-0043" available="true">
+        <name>Сумка-узелок Stripe Silver Leaf</name>
+        <url>https://larastudio-textile.github.io/item-ls-0043.html</url>
+        <price>4200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0043/LS-0043_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0043/LS-0043_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0043/LS-0043_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0043/LS-0043_04.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0043/LS-0043_05.jfif</picture>
+        <description>Серебристый кристаллон с чёрным флоковым рисунком создаёт выразительную игру фактур. Декоративные детали из чёрного дюшеса дополняют композицию и подчёркивают форму сумки.
+
+Внутри — чёрный атлас.
+
+Модель выполнена в конструкции узелка с ручками разной длины и сформированным дном. Для застёжки предусмотрена магнитная кнопка.
+
+Характеристики:
+- Лицевая ткань: Комбинация серебристого кристаллона с черной флок-печатью (основная ткань) и черного дюшеса (декор)
+- Оборот / кайма: Черный атлас
+- Конструкция / форма: Узел с разновеликими ручками и сформированным дном
+- Размер, см: дно: 22 х 9 см  / высота стенок: 17 см / высота в узле -  36 см
+- Комплектация / фурнитура: магнитная кнопка</description>
+        <param name="Артикул">LS-0043</param>
+      </offer>
+      <offer id="LS-0044" available="true">
+        <name>Сумка-тоут Atlas Terra Lock</name>
+        <url>https://larastudio-textile.github.io/item-ls-0044.html</url>
+        <price>4300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0044/LS-0044_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0044/LS-0044_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0044/LS-0044_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0044/LS-0044_04.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0044/LS-0044_05.jfif</picture>
+        <description>Этнический принт на бежевом фоне и насыщенный терракотовый цвет внутренней ткани образуют выразительное сочетание.
+
+Основная ткань — дак с рисунком. Внутри — однотонный дак терракотового цвета.
+
+Модель дополнена пластиковой рулонной молнией с одним бегунком. Концевик выполнен из ткани.
+
+Характеристики:
+- Лицевая ткань: Дак с этническим принтом на бежевом фоне
+- Оборот / кайма: Дак насыщенного терракотового цвета. 
+- Размер, см: ширина / высота / глубина - 36 / 28 / 15.
+- Комплектация / фурнитура: Пластиковая рулонная молния с одним бегунком и концевиком из ткани.</description>
+        <param name="Артикул">LS-0044</param>
+      </offer>
+      <offer id="LS-0045" available="true">
+        <name>Сумка-тоут Wild Trace Mini Chain</name>
+        <url>https://larastudio-textile.github.io/item-ls-0045.html</url>
+        <price>3100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0045/LS-0045_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0045/LS-0045_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0045/LS-0045_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0045/LS-0045_04.jfif</picture>
+        <description>Леопардовый принт и насыщенный цвет внутренней ткани делают эту миниатюрную модель особенно выразительной.
+
+Основная ткань — дак с леопардовым рисунком. Внутри — дак цвета фуксии.
+
+В качестве плечевого ремня предусмотрена серебристая металлическая цепочка длиной 120 см с карабинами на концах. Вместо цепочки можно выбрать текстильный плечевой ремень.
+
+Характеристики:
+- Лицевая ткань: Дак с леопардовым принтом
+- Оборот / кайма: Дак цвета фуксия
+- Конструкция / форма: Плечевой ремень: металлическая цепочка серебристого цвета с карабинами на концах длина 120 см.
+- Размер, см: ширина / высота / глубина - 21 × 17 × 11 см.
+- Комплектация / фурнитура: Есть текстильный вариант плечевого ременя 
+- Особенности: Альтернативный вариант плечевого ремня — текстильный.</description>
+        <param name="Артикул">LS-0045</param>
+      </offer>
+      <offer id="LS-0046" available="true">
+        <name>Pink Russian Mini Chain</name>
+        <url>https://larastudio-textile.github.io/item-ls-0046.html</url>
+        <price>3100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <vendor>Lara Studio</vendor>
+        <picture>https://larastudio-textile.github.io/images/LS-0046/LS-0046_01.png</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0046/LS-0046_02.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0046/LS-0046_03.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0046/LS-0046_04.jfif</picture>
+        <picture>https://larastudio-textile.github.io/images/LS-0046/LS-0046_05.jfif</picture>
+        <description>Основная ткань этой модели — джинсовая ткань из итальянского стока с логотипным рисунком.
+
+Внутри — дак насыщенного красного цвета.
+
+Модель комплектуется серебристой металлической цепочкой длиной 120 см с карабинами на концах. Эта модель предлагается только с цепочкой.
+
+Характеристики:
+- Лицевая ткань: Итальянский сток: джинсовая ткань с логотипом
+- Оборот / кайма: Дак красного цвета 
+- Конструкция / форма: Плечевой ремень: металлическая цепочка серебристого цвета с карабинами на концах длина 120 см.
+- Размер, см: ширина / высота / глубина - 21 × 17 × 11 см.
+- Комплектация / фурнитура: Только с ремнем из цепочки</description>
+        <param name="Артикул">LS-0046</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
